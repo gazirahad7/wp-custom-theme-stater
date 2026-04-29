@@ -26,7 +26,11 @@ function custom_scripts()
 	}
 
 	// styles
-	wp_enqueue_style('custom_styles', $dir . '/assets/css/main.css', array(), $version);
+	wp_enqueue_style('custom_base', $dir . '/assets/css/base.css', array(), $version);
+	wp_enqueue_style('custom_main', $dir . '/assets/css/main.css', array(), $version);
+	wp_enqueue_style('custom_responsive', $dir . '/assets/css/responsive.css', array(), $version);
+
+
 	wp_enqueue_style('theme_styles', $dir . '/style.css', array(), $version);
 
 
